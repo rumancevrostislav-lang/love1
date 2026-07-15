@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Узнай свой идеальный типаж ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background-hearts"></div>
+
+<!-- Главная -->
+<section id="start-screen" class="screen active">
+
+    <div class="card">
+
+        <h1>💖 Узнай свой идеальный типаж 💖</h1>
+
+        <p class="subtitle">
+            Ответь на несколько вопросов и узнай результат.
+        </p>
+
+        <button id="startBtn" class="main-btn">
+            Начать
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Викторина -->
+<section id="quiz-screen" class="screen">
+
+<div class="quiz-card">
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<div class="counter">
+Вопрос <span id="currentQuestion">1</span> / 9
+</div>
+
+<h2 id="question"></h2>
+
+<div id="answers" class="answers"></div>
+
+</div>
+
+</section>
+
+<!-- Результат -->
+
+<section id="result-screen" class="screen">
+
+<div class="result-card">
+
+<div class="photo-frame">
+
+<img src="photo.jpg" alt="Я">
+
+</div>
+
+<h1>❤️ Ты нашла свой идеальный типаж ❤️</h1>
+
+<h2 class="me">
+Я
+</h2>
+
+<p class="love-text">
+
+А знаешь, почему все ответы вели сюда?<br><br>
+
+Потому что твой идеальный парень уже давно рядом ❤️
+
+</p>
+
+<button id="restartBtn" class="main-btn">
+
+Пройти ещё раз
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Конфетти -->
+
+<div id="confetti-container"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
